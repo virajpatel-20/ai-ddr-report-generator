@@ -1,0 +1,15 @@
+Thermal Report
+
+Thermal scan results:
+
+Bedroom Wall:
+Temperature variation detected between 24°C and 28°C.
+
+Exterior Wall:
+Thermal anomaly detected indicating moisture presence.
+
+Living Room:
+No significant anomaly.
+
+Equipment used:
+Infrared Thermal Camera
